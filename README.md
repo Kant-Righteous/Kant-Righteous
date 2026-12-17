@@ -1,12 +1,5 @@
 <p align="center">
-  <a href="https://zhengyi.ch">
-    <img src="assets/banner.svg" alt="Zhengyi CHEN — Software Developer · AI & Data" width="100%">
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://zhengyi.ch"><img src="https://img.shields.io/badge/Website-zhengyi.ch-FF7A45?style=for-the-badge&labelColor=0A0706" alt="Website"></a>
-  <a href="https://www.linkedin.com/in/chenzhengyi"><img src="https://img.shields.io/badge/LinkedIn-chenzhengyi-8B7BFF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A0706" alt="LinkedIn"></a>
+  <img src="assets/banner.svg" alt="Zhengyi CHEN — Software Developer · AI & Data" width="100%">
 </p>
 
 ### ⚡ What I do
