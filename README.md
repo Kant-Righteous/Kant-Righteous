@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><img src="assets/banner.svg" alt="Zhengyi CHEN — Software Developer · AI & Data" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kant-Righteous/Kant-Righteous/main/assets/banner.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kant-Righteous/Kant-Righteous/main/assets/banner.svg"><img src="https://raw.githubusercontent.com/Kant-Righteous/Kant-Righteous/main/assets/banner.svg" alt="Zhengyi CHEN — Software Developer · AI & Data" width="100%"></picture>
 </p>
 
 ### ⚡ What I do
@@ -16,15 +16,15 @@ I build full-stack apps and LLM-powered tools, and I like problems where code me
 <table>
   <tr>
     <td><b>AI &amp; Data</b></td>
-    <td><picture><img src="https://skillicons.dev/icons?i=py&theme=dark" alt="Python" height="40"></picture> &nbsp;<sub>LLM apps · RAG · MCP · RLHF · Jupyter · Pandas · SQL</sub></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py&theme=dark"><img src="https://skillicons.dev/icons?i=py&theme=dark" alt="Python" height="40"></picture> &nbsp;<sub>LLM apps · RAG · MCP · RLHF · Jupyter · Pandas · SQL</sub></td>
   </tr>
   <tr>
     <td><b>Development</b></td>
-    <td><picture><img src="https://skillicons.dev/icons?i=ts,java,dart,flutter,tauri,html,css&theme=dark" alt="TypeScript, Java, Dart, Flutter, Tauri, HTML, CSS" height="40"></picture></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,java,dart,flutter,tauri,html,css&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,java,dart,flutter,tauri,html,css&theme=dark"><img src="https://skillicons.dev/icons?i=ts,java,dart,flutter,tauri,html,css&theme=dark" alt="TypeScript, Java, Dart, Flutter, Tauri, HTML, CSS" height="40"></picture></td>
   </tr>
   <tr>
     <td><b>Cloud &amp; DevOps</b></td>
-    <td><picture><img src="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,gitlab,githubactions,linux&theme=dark" alt="AWS, GCP, Docker, Kubernetes, GitLab, GitHub Actions, Linux" height="40"></picture> <picture><img src="assets/oci.svg" alt="Oracle Cloud Infrastructure" height="40"></picture></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,gitlab,githubactions,linux&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,gitlab,githubactions,linux&theme=dark"><img src="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,gitlab,githubactions,linux&theme=dark" alt="AWS, GCP, Docker, Kubernetes, GitLab, GitHub Actions, Linux" height="40"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kant-Righteous/Kant-Righteous/main/assets/oci.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kant-Righteous/Kant-Righteous/main/assets/oci.svg"><img src="https://raw.githubusercontent.com/Kant-Righteous/Kant-Righteous/main/assets/oci.svg" alt="Oracle Cloud Infrastructure" height="40"></picture></td>
   </tr>
 </table>
 
@@ -41,10 +41,10 @@ I build full-stack apps and LLM-powered tools, and I like problems where code me
 ### 📊 GitHub
 
 <p align="center">
-  <picture><img src="assets/activity.svg" alt="Contribution activity over the last 12 months" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kant-Righteous/Kant-Righteous/main/assets/activity.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kant-Righteous/Kant-Righteous/main/assets/activity.svg"><img src="https://raw.githubusercontent.com/Kant-Righteous/Kant-Righteous/main/assets/activity.svg" alt="Contribution activity over the last 12 months" width="100%"></picture>
 </p>
 <p align="center">
-  <picture><img src="assets/languages.svg" alt="Most used languages" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kant-Righteous/Kant-Righteous/main/assets/languages.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kant-Righteous/Kant-Righteous/main/assets/languages.svg"><img src="https://raw.githubusercontent.com/Kant-Righteous/Kant-Righteous/main/assets/languages.svg" alt="Most used languages" width="100%"></picture>
 </p>
 
 <p align="center">
